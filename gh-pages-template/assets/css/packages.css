@@ -45,6 +45,17 @@
     justify-content: flex-start;
 }
 
+.asset-actions .button {
+    min-width: 5.5rem;
+    min-height: 2.75rem;
+    padding: .45rem .75rem;
+    background: var(--jackal-surface);
+}
+
+.asset-actions .button:hover {
+    background: var(--jackal-accent-soft);
+}
+
 /* Custom focus styles for search input to match theme */
 #searchInput:focus {
     border-color: var(--jackal-accent);

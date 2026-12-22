@@ -451,12 +451,12 @@ class UIManager {
                 <td>
                     <div class="asset-actions">
                         ${githubUrl ? `
-                            <a href="${escapeAttribute(githubUrl)}" class="btn btn-outline-primary btn-sm" target="_blank" rel="noopener">
+                            <a href="${escapeAttribute(githubUrl)}" class="button button-outline" target="_blank" rel="noopener">
                                 GitHub
                             </a>
                         ` : '<span class="text-muted small">Unavailable</span>'}
                         ${asset.directUrl ? `
-                            <a href="${escapeAttribute(asset.directUrl)}" class="btn btn-primary btn-sm" target="_blank" rel="noopener">
+                            <a href="${escapeAttribute(asset.directUrl)}" class="button button-outline" target="_blank" rel="noopener">
                                 Direct
                             </a>
                         ` : ''}
