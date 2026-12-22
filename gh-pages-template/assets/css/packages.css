@@ -7,10 +7,12 @@
 
 .release-detail {
     margin-inline: auto;
-    max-width: 72rem;
+    width: min(100%, 72rem);
 }
 
 .release-heading {
+    overflow-wrap: anywhere;
+    margin-block: 1.5rem;
     border-bottom: 1px solid var(--jackal-border);
     padding-bottom: 1rem;
     text-align: center;
