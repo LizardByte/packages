@@ -46,7 +46,7 @@
 }
 
 .asset-actions .button {
-    min-width: 5.5rem;
+    min-width: 6.5rem;
     min-height: 2.75rem;
     padding: .45rem .75rem;
     background: var(--jackal-surface);
