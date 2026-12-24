@@ -1,0 +1,18 @@
+#statsGrid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(.4rem, 1.2vw, 1rem); }
+#statsGrid .card { padding: 1rem .25rem; }
+#statsGrid .card-title { margin: 0; font-size: clamp(1.3rem, 2vw, 1.8rem); color: var(--jackal-accent); }
+#statsGrid .card-text { margin: .2rem 0 0; font-size: clamp(.75rem, 2vw, .95rem); }
+#repositoryGrid { align-items: stretch; }
+#repositoryGrid .card { height: 100%; }
+#repositoryGrid .card-title { margin: 0 0 .8rem; font-size: 1.05rem; overflow-wrap: anywhere; }
+#repositoryGrid .list-group { margin: 0; }
+#repositoryGrid .list-group-item {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  padding: .7rem 0;
+  border: 0;
+  border-top: 1px solid var(--jackal-border);
+  border-radius: 0;
+}
+#repositoryGrid .list-group-item:last-child { padding-bottom: 0; }
+#browseControls, #archiveControls { display: block; max-width: 35rem; margin-inline: auto; }

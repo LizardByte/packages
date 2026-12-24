@@ -91,11 +91,9 @@ function parseReleaseHash() {
  * Handles loading and managing repository data from packages.json.
  */
 class RepositoryDataManager {
-    constructor() {
-        this.repositoryData = [];
-        this.orgName = 'LizardByte'; // Organization name
-        this.packagesPath = 'packages.json';
-    }
+    repositoryData = [];
+    orgName = 'LizardByte';
+    packagesPath = 'packages.json';
 
     /**
      * Fetch the last successful workflow run time from GitHub API.
@@ -252,6 +250,9 @@ class RepositoryDataManager {
  * Handles all DOM manipulation and rendering.
  */
 class UIManager {
+    lastUpdated = null;
+    currentRepos = [];
+
     constructor() {
         this.repositoryGrid = document.getElementById('repositoryGrid');
         this.searchInput = document.getElementById('searchInput');
@@ -264,9 +265,7 @@ class UIManager {
             document.getElementById('archiveControls'),
             document.getElementById('statsGrid')
         ].filter(Boolean);
-        this.lastUpdated = null; // Store lastUpdated from packages.json
         this.expandedRepositories = new Set();
-        this.currentRepos = [];
     }
 
     /**
@@ -451,12 +450,12 @@ class UIManager {
                 <td>
                     <div class="asset-actions">
                         ${githubUrl ? `
-                            <a href="${escapeAttribute(githubUrl)}" class="btn btn-outline-primary btn-sm" target="_blank" rel="noopener">
+                            <a href="${escapeAttribute(githubUrl)}" class="button button-outline" target="_blank" rel="noopener">
                                 GitHub
                             </a>
                         ` : '<span class="text-muted small">Unavailable</span>'}
                         ${asset.directUrl ? `
-                            <a href="${escapeAttribute(asset.directUrl)}" class="btn btn-primary btn-sm" target="_blank" rel="noopener">
+                            <a href="${escapeAttribute(asset.directUrl)}" class="button button-outline" target="_blank" rel="noopener">
                                 Direct
                             </a>
                         ` : ''}
@@ -609,10 +608,11 @@ class FilterManager {
  * Coordinates all components and manages application state.
  */
 class LizardByteAssetsApp {
+    filterManager = null;
+
     constructor() {
         this.dataManager = new RepositoryDataManager();
         this.uiManager = new UIManager();
-        this.filterManager = null;
     }
 
     /**

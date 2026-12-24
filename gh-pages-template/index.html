@@ -1,15 +1,11 @@
 ---
 title: Packages
 subtitle: Centralized storage for release assets from LizardByte repositories
-layout: page
-full-width: true
-after-content:
-- donate.html
-- support.html
-css:
-- /packages/assets/css/packages.css
-js:
-- /packages/assets/js/app.js
+layout: catalog
+styles:
+  - /assets/css/packages.css
+scripts:
+  - /assets/js/app.js
 ---
 
 <div class="container-fluid">
@@ -17,7 +13,7 @@ js:
     <div class="row justify-content-center mb-4" id="browseControls">
         <div class="col-md-8 col-lg-6">
             <label class="visually-hidden" for="searchInput">Search repositories and releases</label>
-            <input type="text" id="searchInput" class="form-control form-control-lg" placeholder="Search repositories and releases...">
+            <input type="search" id="searchInput" class="form-control form-control-lg" placeholder="Search repositories and releases...">
         </div>
     </div>
 
